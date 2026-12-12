@@ -4,7 +4,7 @@ MalayDoom aims to support a broad range of Doom source ports, covering both clas
 
 This page records the localization features tested across different ports and versions, including DeHackEd/BEX text mnemonics and menu graphics. Compatibility may vary between ports and versions.
 
-> **Last updated: 16th of November 2026**
+> **Last updated: 6th of December 2026**
 
 ## Compatibility Table
 
@@ -103,7 +103,7 @@ Since filenames in DOS are limited to 8 characters, a separate zip file is provi
   
   - The embedded DEHACKED file are included as MalaySIG.deh*
 
-- MalayDoom.deh = MalayDEH.deh*
+- MalayDoom-DeHackEd.deh = MalayDEH.deh*
 
 \* = for use with the Boom source port, since it doesn't have the embedded DeHackEd lump support introduced in MBF
 
@@ -181,12 +181,12 @@ Chocolate Doom v3.1.1, Crispy Doom v7.1.0, PrBoom+ v2.6.66, PrBoomX v2.9.2, DSDA
 | Text Screen Line Wrapping                                      | N         | Y      | N       | N       | N    | N      | N      | N      | N      | N      | N        | N                  | N     | N      | N          | N         | N                  |
 | UMAPINFO                                                       | -         | Y      | Y       | Y       | Y    | Y      | Y      | Y      | Y      | Y      | Y        | -                  | -     | -      | -          | -         | -                  |
 | BEX's [STRING] Mnemonics                                       | Y**³**    | Y      | Y       | Y       | Y    | Y      | Y      | Y      | Y      | Y      | Y        | Y                  | Y     | Y      | Y**³**     | Y         | -                  |
-| QUITMSG                                                        | Y         | Y      | N       | N       | N    | N      | Y      | Y      | Y      | Y      | Y        | Y                  | Y     | Y      | N          | N         | -                  |
-| QUITMSG1-14                                                    | N         | N      | N       | N       | Y    | Y      | Y      | Y      | Y      | Y      | -        | N                  | Y     | Y      | N          | N         | -                  |
+| QUITMSG**⁵**                                                   | Y         | Y      | N       | N       | -    | -      | Y      | Y      | Y      | Y      | Y        | Y                  | Y     | Y      | N          | N         | -                  |
+| QUITMSG1-14**⁵**                                               | N         | N      | N       | N       | Y    | Y      | Y      | Y      | Y      | Y      | -        | N                  | Y     | Y      | N          | N         | -                  |
 | "Press Y to Quit." text (DOSY)                                 | N         | N      | Y       | Y       | Y    | Y      | R      | R      | Y      | Y      | Y        | N                  | Y     | Y      | Y          | Y         | -                  |
 | Secret revealed notification (HUSTR_SECRETFOUND)               | -         | N      | N       | N       | Y    | Y**⁴** | Y**⁴** | Y**⁴** | Y**⁴** | A      | N        | A                  | A     | A      | -          | -         | -                  |
 | Alternate secret revealed notifications (Count, Percentage...) | -         | -      | -       | -       | -    | N      | N      | N      | N      | -      | -        | -                  | -     | -      | -          | -         | -                  |
-| Milestone notifications                                        | -         | -      | -       | N       | -    | N      | N      | N      | N      | -      | -        | -                  | -     | -      | -          | -         | -                  |
+| Milestone notifications                                        | -         | -      | -       | N       | -    | N      | -      | N      | N      | -      | -        | -                  | -     | -      | -          | -         | -                  |
 | Evil Sceptre & Unholy Bible pickup message (BETA_BONUS3/4)     | -         | Y      | -       | -       | Y    | Y      | Y      | Y      | Y      | A      | Y        | A                  | A     | A      | -          | -         | -                  |
 | "Empty Slot" text (EMPTYSTRING)                                | N         | N      | Y       | Y       | Y    | Y      | Y      | Y      | Y      | -      | -        | -                  | -     | -      | Y          | Y         | -                  |
 | "Gamma Correction Level" text (GAMMALVL)                       | Y         | Y      | Y       | Y       | Y    | Y      | N      | N      | N      | -      | Y        | A                  | A     | A      | Y          | Y         | -                  |
@@ -209,6 +209,8 @@ Chocolate Doom v3.1.1, Crispy Doom v7.1.0, PrBoom+ v2.6.66, PrBoomX v2.9.2, DSDA
 **3** = Requires the separate deh file (or `-dehlump` parameter for Chocolate Doom)
 
 **4** = Nyan: Secret Message Format must be set to `Default`; Woof!/Nugget/Cherry: Announce Revealed Secrets must be set to `On`
+
+5 = Remedied for some ports in Revision 1.2 through the use of vanilla DeHackEd's `Text` blocks.
 
 \* = See the [Not Supported](#not-supported) section below
 
@@ -237,6 +239,6 @@ Chocolate Doom v3.1.1, Crispy Doom v7.1.0, PrBoom+ v2.6.66, PrBoomX v2.9.2, DSDA
 
 ... which makes sense. In versions 0.25 through 0.28 of DSDA-Doom, if the `M_LVLTBL` lump is not provided by a wad then ALL the options in the menu falls back to NOT use these graphics lumps, while still allowing those graphics to appear as menu titles in their respective submenus.
 
-Another removal is the `DOSY` BEX mnemonic (the "Press Y to quit" text) support in **Woof! v16.0.0** and **Nugget Doom v6.0.0**.
+Another removal is the `DOSY` BEX mnemonic (the "Press Y to quit" text) support in **Woof! v16.0.0** and **Nugget Doom v6.0.0**. These will be readded in the next Woof update! ([Woof! Pull Request #3068](https://github.com/fabiangreffrath/woof/pull/3068))
 
 The affected lumps and mnemonics are still kept in the wad files in case some other ports also use the same lumps and/or mnemonics. For example, Cherry Doom, a fork of Nugget Doom, still use Boom's static menu graphic lumps, and thus will use `M_LVLTBL` for the Level Table menu option.

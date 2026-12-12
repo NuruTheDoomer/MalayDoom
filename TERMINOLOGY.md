@@ -73,8 +73,6 @@ Some level names use puns, jokes, double meanings, idioms, or deliberately unusu
 
 Depending on the context, MalayDoom may preserve the original wordplay or tone, adapt it into a different Malay expression, or use a title that better reflects the level's setting or role in the game.
 
-
-
 ##### Doom II MAP07
 
 **Original:** Dead Simple  
@@ -88,13 +86,13 @@ Depending on the context, MalayDoom may preserve the original wordplay or tone, 
 **MalayDoom:** Gerbang Menuju Neraka  
 **Rationale:** The original's colloquial expression was difficult to adapt naturally into Malay. The localized title instead emphasizes the level's role as a transition from the city levels to Hell.
 
-#### Doom II MAP23
+##### Doom II MAP23
 
 **Original:** Barrels o' Fun  
 **MalayDoom:** Tong Keseronokan  
 **Rationale:** A direct translation that retains the playful tone of the level name.
 
-#### Plutonia MAP32
+##### Plutonia MAP32
 
 **Original:** Go 2 It  
 **MalayDoom:** Maju-Maju Redah  
@@ -172,7 +170,7 @@ Below are cheat code messages that are not direct translation of the original me
 | --------------------- | -------------------------- | --------------------------------- | ----------------------------------------- |
 | IDDQD                 | Degreelessness Mode ON/OFF | Mod Kebal BUKA/TUTUP              | Lit. Invulnerable mode.                   |
 | IDKFA                 | Very Happy Ammo Added      | Senjata, Amunisi dan Kunci Diberi | Lit. Weapons, ammunitions and keys given. |
-| IDFA                  | Ammo (no keys) Added       | Senjata dan Amunisi Diberi        | Lit. Weapon and ammunition given.         |
+| IDFA                  | Ammo (no keys) Added       | Senjata dan Amunisi Diberi        | Lit. Weapons and ammunitions given.       |
 | IDCLIP<br/>IDSPISPOPD | No Clipping Mode ON/OFF    | Mod Tembus Tahap BUKA/TUTUP       | Lit. Pass through level mode.             |
 
 ## Translation Style
